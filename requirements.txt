@@ -1,20 +1,23 @@
-numpy
-scipy
-ase
-csp-cryspy 
-dscribe 
-physbo
-fairchem-core
-pymatgen
-pandas
-scikit-learn
-pytest
-periodictable
-torch_geometric
-torch
+numpy==1.26.4
+scipy==1.13.1
+ase==3.26.0
+csp-cryspy==1.4.3
+dscribe==2.1.2
+physbo==3.2.1
+fairchem-core==1.10.0
+pymatgen==2024.8.9
+pandas==2.3.3
+scikit-learn==1.6.1
+pytest==8.4.2
+periodictable==2.0.2
+torch_geometric==2.6.1
+# fairchem-core 1.10.0 requires torch~=2.4.0.
+torch==2.4.1
+# torch-scatter==2.1.2
 torch-scatter
-torch-sparse
+# torch-sparse==0.6.18
+# torch-sparse
 phonopy
 phono3py
-matplotlib
+matplotlib==3.9.4
 # seekpath
