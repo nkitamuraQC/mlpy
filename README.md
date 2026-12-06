@@ -15,7 +15,7 @@ see ```test/```
 ## Installation
 
 ```shell
-conda create -n mlplib_env python=3.9
+conda create -n mlplib_env python=3.10
 conda activate mlplib_env
 git clone https://github.com/nkitamuraQC/mlpy.git
 cd mlpy
